@@ -1,5 +1,7 @@
 # 🌵 Atlas AI: Offroad Terrain Segmentation
 
+![Offroad Semantic Scene Segmentation](demo_screenshot.png)
+
 **Validation mIoU: 61.42%** | **Official Test mIoU: 25.36%**
 
 [![Report](https://img.shields.io/badge/Report-Project%20Analysis-red.svg)](https://docs.google.com/document/d/1M6RaimGfEBxcZ00kvSOTMjiEldBgg0y7/edit)
